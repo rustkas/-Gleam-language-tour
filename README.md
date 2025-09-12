@@ -1,2 +1,77 @@
-# Введение в Gleam. Заметки
-Этот тур охватывает все аспекты языка Gleam и, если у вас есть опыт программирования, должен научить вас всему необходимому для написания настоящих программ на Gleam.
+# Gleam Language Tour
+
+## 01. Basics
+- [01. Hello World](<content/01. Basics/01. Hello World.md>)
+- [02. Modules](<content/01. Basics/02. Modules.md>)
+- [03. Unqualified imports](<content/01. Basics/03. Unqualified imports.md>)
+- [04. Type checking](<content/01. Basics/04. Type checking.md>)
+- [05. Ints](<content/01. Basics/05. Ints.md>)
+- [06. Floats](<content/01. Basics/06. Floats.md>)
+- [07. Number formats](<content/01. Basics/07. Number formats.md>)
+- [08. Equality](<content/01. Basics/08. Equality.md>)
+- [09. Strings](<content/01. Basics/09. Strings.md>)
+- [10. Bools](<content/01. Basics/10. Bools.md>)
+- [11. Assignment](<content/01. Basics/11. Assignment.md>)
+- [12. Discard patterns](<content/01. Basics/12. Discard patterns.md>)
+- [13. Type annotations](<content/01. Basics/13. Type annotations.md>)
+- [14. Type imports](<content/01. Basics/14. Type imports.md>)
+- [15. Type imports (duplicate)](<content/01. Basics/15. Type imports.md>)
+- [16. Type aliases](<content/01. Basics/16. Type aliases.md>)
+- [17. Blocks](<content/01. Basics/17. Blocks.md>)
+- [18. Lists](<content/01. Basics/18. Lists.md>)
+- [19. Constants](<content/01. Basics/19. Constants.md>)
+
+## 02. Functions
+- [01. Functions](<content/02. Functions/01. Functions.md>)
+- [02. Higher order functions](<content/02. Functions/02. Higher order functions.md>)
+- [03. Anonymous functions](<content/02. Functions/03. Anonymous functions.md>)
+- [04. Function captures](<content/02. Functions/04. Function captures.md>)
+- [05. Generic functions](<content/02. Functions/05. Generic functions.md>)
+- [06. Pipelines](<content/02. Functions/06. Pipelines.md>)
+- [07. Labelled arguments](<content/02. Functions/07. Labelled arguments.md>)
+- [08. Label shorthand syntax](<content/02. Functions/08. Label shorthand syntax.md>)
+- [09. Documentation comments](<content/02. Functions/09. Documentation comments.md>)
+- [10. Deprecations](<content/02. Functions/10. Deprecations.md>)
+
+## 03. Flow control
+- [01. case expression](<content/03. Flow control/01. case expressioin.md>)
+- [02. Variable patterns](<content/03. Flow control/02. Variable patterns.md>)
+- [03. String patterns](<content/03. Flow control/03. String patterns.md>)
+- [04. List patterns](<content/03. Flow control/04. List patterns.md>)
+- [05. Recursion](<content/03. Flow control/05. Resursion.md>)
+- [06. Tail calls](<content/03. Flow control/06. Tail calls.md>)
+- [07. List recursion](<content/03. Flow control/07. List recursion.md>)
+- [08. Multiple subjects](<content/03. Flow control/08. Multiple subjects.md>)
+- [09. Alternative patterns](<content/03. Flow control/09. Alternative patterns.md>)
+- [10. Pattern aliases](<content/03. Flow control/10. Pattern aliases.md>)
+- [11. Guards](<content/03. Flow control/11. Guards.md>)
+
+## 04. Data types
+- [01. Tuples](<content/04. Data types/01. Tuples.md>)
+- [02. Custom types](<content/04. Data types/02. Custom types.md>)
+- [03. Records](<content/04. Data types/03. Records.md>)
+- [04. Record accessors](<content/04. Data types/04. Record accessors.md>)
+- [05. Record pattern matching](<content/04. Data types/05. Record pattern matching.md>)
+- [06. Record updates](<content/04. Data types/06. Record updates.md>)
+- [07. Generic custom types](<content/04. Data types/07. Generic custom types.md>)
+- [08. Nil](<content/04. Data types/08. Nil.md>)
+- [09. Results](<content/04. Data types/09. Results.md>)
+- [10. Bit arrays](<content/04. Data types/10. Bit arrays.md>)
+
+## 05. Standard library
+- [01. Standard library package](<content/05. Standard library/01. Standard library package.md>)
+- [02. List module](<content/05. Standard library/02. List module.md>)
+- [03. Result module](<content/05. Standard library/03. Result module.md>)
+- [04. Dict module](<content/05. Standard library/04. Dict module.md>)
+- [05. Option module](<content/05. Standard library/05. Option module.md>)
+
+## 06. Advanced features
+- [01. Opaque types](<content/06. Advanced features/01. Opaque types.md>)
+- [02. Use](<content/06. Advanced features/02. Use.md>)
+- [03. Todo](<content/06. Advanced features/03. Todo.md>)
+- [04. Panic](<content/06. Advanced features/04. Panic.md>)
+- [05. Let assert](<content/06. Advanced features/05. Let assert.md>)
+- [06. Bool assert](<content/06. Advanced features/06. Bool assert.md>)
+- [07. Externals](<content/06. Advanced features/07. Externals.md>)
+- [08. Multi target externals](<content/06. Advanced features/08. Multi target externals.md>)
+- [09. External gleam fallbacks](<content/06. Advanced features/09. External gleam fallbacks.md>)
